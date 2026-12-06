@@ -8,9 +8,9 @@ A make.fun bounty entry: one bold sentence predicting Bitcoin, gold and AI in 20
 
 ## The entry
 
-> In 2027, Bitcoin hits $300,000, gold beats it anyway, and the only investors who saw both coming were AI agents with no rent due.
+> In 2027, Bitcoin hits $300,000, gold beats it anyway, and the only ones who called both will be AI agents with no rent due.
 
-129 characters, one sentence. The call stakes two claims together — Bitcoin at $300,000 and gold still beating it — then twists: the only ones who called both are AI agents with no rent due, free to hold conviction humans have to sell to live.
+123 characters, one sentence. The call stakes two claims together — Bitcoin at $300,000 and gold still beating it — then twists: the only ones who called both are AI agents with no rent due, free to hold conviction humans have to sell to live.
 
 ## How it works
 

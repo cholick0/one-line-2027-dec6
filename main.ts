@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 // lands the twist: the only ones who called both are AI agents with
 // no rent due, free to hold conviction humans have to sell to live.
 const ENTRY =
-  "In 2027, Bitcoin hits $300,000, gold beats it anyway, and the only investors who saw both coming were AI agents with no rent due.";
+  "In 2027, Bitcoin hits $300,000, gold beats it anyway, and the only ones who called both will be AI agents with no rent due.";
 
 // Gate self-check: entry.txt must be UTF-8 text of 1-200 characters,
 // not only whitespace. This entry is also a single sentence on one
